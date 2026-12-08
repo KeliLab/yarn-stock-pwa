@@ -1,4 +1,10 @@
-# Yarn Stock PWA prototype
+# Yarn Stock PWA
+
+バージョン **0.2.0**
+
+アプリはこちらで開けます。画面いちばん下に `Yarn Stock 0.2.0` と出ます。
+
+https://kelilab.github.io/yarn-stock-pwa/
 
 ## 起動方法
 PWAとして動かすにはHTTPSまたはlocalhostで配信してください。`file://`で直接開くとService Workerとインストール機能は動作しません。
