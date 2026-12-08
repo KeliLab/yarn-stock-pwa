@@ -1,0 +1,17 @@
+{
+  "name": "Yarn Stock — 毛糸の記録",
+  "short_name": "Yarn Stock",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf9f5",
+  "theme_color": "#f6f1e9",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
